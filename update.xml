@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>2.2.25.131</version>
-    <url>https://github.com/felipefr02/StandPRO-releases/releases/download/v2.2.25.131/StandPRO_Setup_v2.2.25.131.exe</url>
-    <checksum algorithm="SHA256">BF4980C263F86F2B65F25898A472E6D5461BC08091080661EE776FDF229757E4</checksum>
+    <version>2.2.25.132</version>
+    <url>https://github.com/felipefr02/StandPRO-releases/releases/download/v2.2.25.132/StandPRO_Setup_v2.2.25.132.exe</url>
+    <checksum algorithm="SHA256">6A498740D430D149AE5A9F69FB6FF35F95EC53859DC83D504FA857FA2713EFC7</checksum>
     <mandatory mode="1">true</mandatory>
 </item>

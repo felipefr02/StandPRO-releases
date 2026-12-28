@@ -1,0 +1,34 @@
+## v2.2.25.138 (2026-12-28) — Nada se perde ao fechar e duas pessoas no mesmo registro
+
+- Listas com a lixeira: excluir uma linha deixa o Salvar aceso. Antes, dava para fechar sem aviso e a linha voltava. Vale em todas as telas com lista, inclusive nas quatro partes do DHF.
+- Auditoria interna: incluir ou mudar um achado deixa o Salvar aceso. Cadastro do item: o fornecedor criado pelo "+ Novo fornecedor" também.
+- Datas que podem ficar vazias: limpar a data deixa o Salvar aceso. Antes, dava para fechar sem aviso e a data voltava. Vale na data de fabricação da O.P., no aceite da instalação da O.S., na investigação da reclamação, no treinamento da máquina nova, nas duas datas do modelo do produto, no laudo, no plano de ensaio, no plano de vigilância, na revisão de risco pós-mercado, no recall e na Política da qualidade.
+- "Copiar para novo" na reclamação, na máquina nova e no modelo do produto: a data vazia continua vazia na cópia. Antes, aparecia a data de hoje.
+- Linha nova do plano de vigilância: a data sugerida que a pessoa tirou não volta ao trocar os meses.
+- Nova avaliação de calibração sem nenhum equipamento cadastrado, e O.P. quando a lista de depósitos não foi carregada: não aparece mais a janela de erro.
+- Pedido de venda: a data gravada em outro formato aparece certa. Antes, aparecia a data de hoje e podia ser gravada por cima.
+- Política da qualidade: se não der para ler o que está gravado, a tela avisa, não deixa escrever e oferece "Tentar carregar novamente". Antes, abria em branco, e salvar apagava o texto e os objetivos.
+- Pedido de compra e solicitação de compra: se outra pessoa salvar no mesmo instante em que a ficha abre, o programa percebe e não grava por cima.
+- Pedido e solicitação de compra, equipamento de medição, avaliação de calibração, estrutura do produto, especificação, distribuição de documentos e itinerário: quando não dá para conferir se outra pessoa alterou a ficha, ela abre só para consulta, com o caminho para carregar de novo. Antes, salvava sem conferir.
+- Equipamento de medição, avaliação de calibração e especificação: se a conexão falha e os dados não vêm, a ficha também fica só para consulta. Vale ao abrir e na volta de "Avaliações", "Nova avaliação" e "Manutenções" do equipamento. Antes, o Salvar continuava ligado.
+- Avaliação de calibração: tirar o certificado confere antes se outra pessoa alterou a avaliação. O arquivo só sai depois dessa conferência.
+- Pedido feito de uma solicitação em caixa: a caixa vem com o último preço pago, sem a diferença de centavos da conta por unidade.
+- "Ações" das compras e do estoque: desenho e frase em "Devolver material", "Devolução de material", "Cotar", "Abrir a cotação" e "Devoluções".
+- Modelo de campos, escolher TAGs: com um resultado só na busca, o Enter adiciona a TAG.
+- CNPJ com letras no meio de um texto colado: o programa pega só o CNPJ.
+- Reabrir a O.P. com foto subindo: a janela espera o envio terminar e se atualiza sozinha.
+- Ao salvar com um programa antigo demais, a mensagem pede para atualizar. Antes, dizia para tentar de novo.
+- Itens e anexos que não carregam: se a conexão falha só na lista, a ficha abre para consulta, com "Tentar carregar novamente". Antes, abria com a lista vazia e o Salvar ligado, e salvar podia apagar o que estava gravado. Vale no pedido, na solicitação, no pedido de venda, na entrada, na saída, no cliente, na lista de peças, na característica técnica (e no "Quando medir"), na especificação, na avaliação de calibração, no DMR, no POP e na inspeção de recebimento. Nesses casos, "Copiar dados" também fica apagado.
+- Checklists do modelo (GSPR e rotulagem), plano de amostragem do item e "Equipamentos utilizados": se os dados não vêm, o Salvar fica apagado. Antes, salvar podia apagar o que estava marcado.
+- Solicitação do estoque, modelo de documento, cadastro do cliente, do fornecedor, do depósito, da máquina nova e do modelo do produto, e registro da O.P.: se os dados não vêm, a tela avisa e fecha.
+- PDF da nota na entrada e na saída: se não der para confirmar o arquivo, o programa avisa e não grava. Antes, a entrada podia ficar sem o PDF.
+- Aprovar o DMR, concluir a O.P. e a O.S. e "Dar entrada" pelo pedido: se uma parte não vem, o programa avisa e não continua. Antes, seguia com a lista incompleta.
+- Plano de amostragem padrão do item: abre com o regime que está gravado (Severa ou Atenuada). Antes, aparecia "Normal", salvar pedia a justificativa de uma troca que ninguém fez, e "Retomar a inspeção" era recusado.
+- Impactos da mudança: se o responsável e o prazo não vêm, "Editar" avisa e não abre. Antes, a janela abria em branco e gravava em branco.
+- Cadastro do cliente: se o preenchimento para no meio, a ficha fica só para consulta, com "Tentar carregar novamente". Antes, salvar podia apagar a situação, o motivo do bloqueio e outros dados.
+- Pedido de venda: se a lista de clientes não vem, o pedido que já tem cliente fica só para consulta. Ao voltar do "Novo cliente" sem conexão, o cliente escolhido continua. Antes, salvar podia deixar o pedido sem cliente.
+- Entrada de material: se a lista de fornecedores não vem, a entrada que já tem fornecedor fica só para consulta. Ao voltar do "Novo fornecedor" sem conexão, o fornecedor escolhido continua. Antes, salvar podia deixar a entrada sem fornecedor.
+- Reclamação de cliente: o mesmo com o proprietário, quando a lista de clientes não vem.
+- Ação corretiva: se a lista de origens não vem, a ação que já tem origem fica só para consulta. Antes, salvar podia apagar a origem.
+- Atividade e relatório de pós-mercado: se os modelos não vêm, o modelo gravado continua. Antes, virava "Geral da empresa".
+- Risco e mudança: o responsável e o solicitante gravados continuam quando a pessoa sai da empresa ou muda de nome. Antes, o campo abria vazio e salvar apagava o nome. A mudança já aprovada também volta a salvar nesse caso.
